@@ -1,7 +1,9 @@
 # 🛡️ Risk Management
 
 A collection of quantitative risk management projects covering market, credit, liquidity, and tail risk analysis.
-
+<div align="center">
+  <img src="https://images.unsplash.com/photo-1559526324-593bc073d938?auto=format&fit=crop&w=1400&q=80" width="100%">
+</div>
 ---
 
 ## 📊 Projects
